@@ -1,4 +1,4 @@
-"""Best AI Shorts Formula entry.
+"""Best AI Shorts Formula entry (280-char gate).
 
 Writes the formula to MAKEFUN_OUTPUT_DIR/entry.txt for the judge.
 """
